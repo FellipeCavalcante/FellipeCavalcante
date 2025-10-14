@@ -2,9 +2,11 @@
 
 <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWx3N2ttNTB0MHZwb3o3ZTlnM3p3dGJoNmtlMjk2Y3MyZzhzcW9hdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/BWD3CtcudWL28/giphy.gif" alt="My Project GIF" width="480" height="259">
 
-### Back-end Developer | Former Lead Computer Technician
+### Back-end Developer 
 
-I am a passionate Back-end developer currently in my **fourth of six semesters** of Systems Analysis and Development at IFRS - Campus Rio Grande. My journey into software development is built on a solid foundation of 2 years of experience as a Lead Computer Technician, where I honed my skills in problem-solving, leadership, and technical support. I thrive on building robust and user-friendly applications and am always eager to learn new technologies.
+I'm a Back-end Developer passionate about technology and problem-solving.
+Currently studying Software Analysis and Development at IFRS, I love working with Java (Spring Boot) and Node.js (NestJS) to build clean, secure, and scalable systems.
+I’m always exploring new tools, learning new things, and turning ideas into code.
 
 ---
 
